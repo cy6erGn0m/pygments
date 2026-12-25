@@ -1,0 +1,74 @@
+tests/examplefiles/cangjie/09_macros_advanced.cj
+  s_f9a2081b273ac3::t_c6fc0a99d95c71 1-289
+tests/examplefiles/cangjie/12_contextual_keywords.cj.output
+  s_f9a2081b273ac3::t_4327fa44160347 1-819
+tests/examplefiles/cangjie/09_macros_advanced.cj.output
+  s_f9a2081b273ac3::t_ceb13aab032b1a 1-2522
+tests/examplefiles/cangjie/07_ffi.cj
+  s_f9a2081b273ac3::t_01d4afa6213f2f 1-182
+tests/examplefiles/cangjie/07_ffi.cj.output
+  s_f9a2081b273ac3::t_f1d869c171813a 1-1541
+tests/examplefiles/cangjie/01_basics.cj.output
+  s_f9a2081b273ac3::t_5b196048bf9e20 1-789
+CHANGES
+  s_f9a2081b273ac3::t_8c543042ff7547 24
+pygments/lexers/cangjie.py
+  s_f9a2081b273ac3::t_b4f2540400b1b1 253
+  s_f9a2081b273ac3::t_a637f3fba8fd21 1-252,254-1171
+tests/examplefiles/cangjie/04_operators_control.cj.output
+  s_f9a2081b273ac3::t_a7d720e6874368 1-2489
+tests/examplefiles/cangjie/08_macros_basics.cj.output
+  s_f9a2081b273ac3::t_deed653237cc0f 1-1664
+tests/examplefiles/cangjie/06_patterns_error.cj
+  s_f9a2081b273ac3::t_c57df9e9401419 1-231
+tests/examplefiles/cangjie/04_operators_control.cj
+  s_f9a2081b273ac3::t_3c1b20e3dabf20 1-295
+pygments/lexers/_mapping.py
+  s_f9a2081b273ac3::t_8b2941ab154a67 78
+tests/examplefiles/cangjie/11_edge_cases.cj.output
+  s_f9a2081b273ac3::t_e6f445dcc27579 1-2593
+tests/examplefiles/cangjie/01_basics.cj
+  s_f9a2081b273ac3::t_44002d72cadec2 1-90
+tests/examplefiles/cangjie/05_strings.cj
+  s_f9a2081b273ac3::t_3ac73eae4375ff 1-163
+tests/examplefiles/cangjie/10_testing_annotations.cj
+  s_f9a2081b273ac3::t_3465b4cf89051d 1-259
+tests/examplefiles/cangjie/03_types.cj.output
+  s_f9a2081b273ac3::t_0a64b87b84d9e8 1-2814
+AUTHORS
+  s_f9a2081b273ac3::t_17031c55e6fccd 163
+tests/examplefiles/cangjie/05_strings.cj.output
+  s_f9a2081b273ac3::t_857909f6eefe39 1-1367
+tests/examplefiles/cangjie/10_testing_annotations.cj.output
+  s_f9a2081b273ac3::t_73114114ca9cf3 1-1723
+tests/examplefiles/cangjie/06_patterns_error.cj.output
+  s_f9a2081b273ac3::t_6b6e0aedd599c5 1-2314
+tests/examplefiles/cangjie/02_functions.cj
+  s_f9a2081b273ac3::t_b81e5c415786dc 1-179
+tests/examplefiles/cangjie/12_contextual_keywords.cj
+  s_f9a2081b273ac3::t_d2de4cf615d435 1-126
+tests/examplefiles/cangjie/03_types.cj
+  s_f9a2081b273ac3::t_e8a85a3219a777 1-376
+tests/examplefiles/cangjie/08_macros_basics.cj
+  s_f9a2081b273ac3::t_05835f6a8741ba 1-177
+tests/examplefiles/cangjie/02_functions.cj.output
+  s_f9a2081b273ac3::t_8a80a1f468c74f 1-1383
+tests/examplefiles/cangjie/11_edge_cases.cj
+  s_f9a2081b273ac3::t_1f296be2df0f52 1-284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c09a4a25744156e7ae2fdd6cbe3fe863d5a85ce8",
+  "prompts": {},
+  "sessions": {
+    "s_f9a2081b273ac3": {
+      "agent_id": {
+        "tool": "letta",
+        "id": "agent-local-93636a04-b539-40f8-8ed1-a174e9db7cb3",
+        "model": "openai-compatible/deepseek-v4.1-flash-1214"
+      },
+      "human_author": null
+    }
+  }
+}
