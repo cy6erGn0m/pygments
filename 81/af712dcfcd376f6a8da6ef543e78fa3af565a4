@@ -1,0 +1,31 @@
+pygments/lexers/cangjie.py
+  s_f9a2081b273ac3::t_b1bf7207a08eb4 1154-1159
+  s_f9a2081b273ac3::t_582ef8fb43365e 1153,1160-1161
+  s_f9a2081b273ac3::t_c5703e4084cfb7 991-1013
+  s_f9a2081b273ac3::t_14e8d4c6fc6bc9 961-967,973,981-988,990
+  s_f9a2081b273ac3::t_f3685a22051042 752,758-759,765-766
+  s_f9a2081b273ac3::t_e60d8f1db8c244 1193
+  s_f9a2081b273ac3::t_29457c88f846ae 298
+  s_f9a2081b273ac3::t_30b923186ea45e 261-270
+  s_f9a2081b273ac3::t_401ed243698b89 296-297,302
+  s_f9a2081b273ac3::t_6263c7485d75aa 1106-1109
+  s_f9a2081b273ac3::t_aa9432360772cc 968-969
+  s_f9a2081b273ac3::t_e75a53b35affe8 1080-1086
+  s_f9a2081b273ac3::t_d64b75990e719e 753-757
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81af712dcfcd376f6a8da6ef543e78fa3af565a4",
+  "prompts": {},
+  "sessions": {
+    "s_f9a2081b273ac3": {
+      "agent_id": {
+        "tool": "letta",
+        "id": "agent-local-93636a04-b539-40f8-8ed1-a174e9db7cb3",
+        "model": "openai-compatible/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "Mashkov Sergey <mashkov.sergey@huawei.com>"
+    }
+  }
+}
